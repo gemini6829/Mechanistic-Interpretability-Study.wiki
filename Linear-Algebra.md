@@ -1,4 +1,4 @@
-[Essence of linear algebra by 3Blue1Brown](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)
+## [Essence of linear algebra by 3Blue1Brown](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)
 
 ### Linear Combinations, Span, and Basis
 * Any coordinates (x, y) are instructions to scale $\hat{i}$ by x and $\hat{j}$ by y. 
@@ -44,3 +44,32 @@
 ### Abstract Vector Spaces
 * Vector spaces are any object (like functions or polynomials) that obeys the rules of addition and scaling.
 * We can treat "text" or "images" as vectors. As long as they follow a few basic axioms, our geometric intuitions about transformations still hold.
+
+## [MIT 18.06 Linear Algebra](https://web.mit.edu/18.06/www/)
+
+1. The Core Foundation (High Priority)
+These lectures build the mental model of "Weights as Linear Maps" and "Activations as Vectors."
+
+Lecture #6: Column Space and Nullspace – Essential for understanding which "directions" in a model's activation space actually contain information.
+
+Lecture #9: Independence, Basis, and Dimension – Critical for the Linear Representation Hypothesis, which suggests models represent concepts as directions in space.
+
+Lecture #10: The Four Fundamental Subspaces – This provides the "Big Picture" of how data moves through a matrix (layer).
+
+2. Geometry and Projections (Essential for "Circuit" Analysis)
+In MI, you often want to "probe" a model by projecting activations onto specific directions to see if a concept (like "sentiment" or "syntax") is present.
+
+Lecture #14: Orthogonal Vectors and Subspaces – Basics of how different features can be independent of one another.
+
+Lecture #15 & #16: Projections onto Subspaces & Least Squares – These are the mathematical foundations for Linear Probing and understanding how a model "filters" information through its heads and layers.
+
+3. Advanced Tools (The "MI Researcher's Toolkit")
+These topics are where the "mechanistic" part of the research happens.
+
+Lecture #21 & #22: Eigenvalues, Eigenvectors, and Diagonalization – Necessary for understanding model stability and how certain "circuits" or repeating patterns emerge during training.
+
+Lecture #29: Singular Value Decomposition (SVD) – If you only watch one advanced lecture, make it this one. SVD is used constantly in MI to compress models, identify "important" directions of data, and perform "weight-based" interpretability.
+
+Lecture #31: Change of Basis – Critical for understanding Superposition. Models often store more features than they have dimensions by using "non-standard" bases.
+
+Lecture #33: Left and Right Inverses; Pseudoinverse – Useful for "reversing" a layer's operation to see what input would have caused a specific internal activation.
